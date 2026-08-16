@@ -2,7 +2,7 @@
 
 **Degradation-Aware Residual Restoration Network for Semiconductor Inspection Images**
 
-Team: **ChipRestore AI** — PSG College of Technology
+Team: **Techtonic** — PSG College of Technology
 Problem Statement: *AI-Based Restoration of Degraded Images for Semiconductor Inspection* (I4C — SEMICON India Hackathon 2026)
 
 ChipRestore jointly denoises and 2x super-resolves grayscale semiconductor
